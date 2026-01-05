@@ -9,7 +9,7 @@ function Hero() {
           <img
             src={user_info.main.photo}
             className="rounded-full mb-6 lg:hidden"
-            alt="janhvi tripathi Graduation Picture"
+            alt="Janhvi Tripathi Graduation Picture"
           />
 
           {/* =========== TOOLTIP TEXT =========== */}
@@ -64,7 +64,7 @@ function Hero() {
             <img
               className="rounded-[10%] transform rotate-3 w-full"
               src={user_info.main.photo}
-              alt="janhvi tripathi Graduation Picture"
+              alt="Janhvi Tripathi Graduation Picture"
             />
           </div>
         </div>
